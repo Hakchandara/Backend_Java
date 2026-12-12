@@ -1,0 +1,32 @@
+# Gradle / build outputs
+.gradle/
+build/
+out/
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# IDEs and local machine metadata
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
+Desktop.ini
+*:Zone.Identifier
+*.swp
+*.swo
+.Trash-*
+
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+*.log
