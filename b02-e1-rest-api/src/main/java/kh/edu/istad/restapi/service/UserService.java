@@ -1,6 +1,7 @@
 package kh.edu.istad.restapi.service;
 
 import kh.edu.istad.restapi.dto.UserAddDto;
+import kh.edu.istad.restapi.dto.UserCountDto;
 import kh.edu.istad.restapi.dto.UserDto;
 import kh.edu.istad.restapi.dto.UserUpdateDto;
 
@@ -23,5 +24,7 @@ public interface UserService {
     UserDto addNew(UserAddDto userAddDto);
 
     List<UserDto> getAll();
+
+    UserCountDto count();
 
 }

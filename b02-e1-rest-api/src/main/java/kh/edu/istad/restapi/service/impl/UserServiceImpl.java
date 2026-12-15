@@ -1,6 +1,7 @@
 package kh.edu.istad.restapi.service.impl;
 
 import kh.edu.istad.restapi.dto.UserAddDto;
+import kh.edu.istad.restapi.dto.UserCountDto;
 import kh.edu.istad.restapi.dto.UserDto;
 import kh.edu.istad.restapi.dto.UserUpdateDto;
 import kh.edu.istad.restapi.mapper.UserMapper;
@@ -84,6 +85,11 @@ public class UserServiceImpl implements UserService {
                 .stream()
                 .map(userMapper::userToUserDto)
                 .toList();
+    }
+
+    @Override
+    public UserCountDto count() {
+        return new UserCountDto(userRepository.count());
     }
 
 }

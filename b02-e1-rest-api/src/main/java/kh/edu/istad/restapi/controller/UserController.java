@@ -1,6 +1,7 @@
 package kh.edu.istad.restapi.controller;
 
 import kh.edu.istad.restapi.dto.UserAddDto;
+import kh.edu.istad.restapi.dto.UserCountDto;
 import kh.edu.istad.restapi.dto.UserDto;
 import kh.edu.istad.restapi.dto.UserUpdateDto;
 import kh.edu.istad.restapi.service.UserService;
@@ -49,5 +50,10 @@ public class UserController {
     @GetMapping
     public List<UserDto> getAll() {
         return userService.getAll();
+    }
+
+    @GetMapping("/count")
+    public UserCountDto count() {
+        return userService.count();
     }
 }
